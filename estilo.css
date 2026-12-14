@@ -1,4 +1,4 @@
-#banner {
+#banner1 {
     width: 800px;
     height: 200px;
     margin: 30px auto;
@@ -6,8 +6,36 @@
     overflow: hidden;
 }
 
-#banner {
+#banner1 img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+a {
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: inherit;
+}
+body{
+    background-color: rgb(105, 9, 9);
+}
+#hed1{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}hr{
+    color: black;
+    background-color: black;
 }
